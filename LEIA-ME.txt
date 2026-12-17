@@ -1,0 +1,38 @@
+MARINELLA — VITRINE VIRTUAL
+
+ARQUIVOS
+- index.html: estrutura e conteúdo das páginas.
+- styles.css: identidade visual e layout responsivo.
+- script.js: catálogo editável, filtros e links do WhatsApp.
+- assets/: coloque aqui as fotos reais dos produtos.
+
+VISUALIZAR
+1. Extraia o ZIP.
+2. Abra a pasta marinella-boutique.
+3. Dê dois cliques em index.html para abrir no navegador.
+4. A conexão com a internet permite carregar as fontes do Google Fonts.
+
+ANTES DE PUBLICAR — IMPORTANTE
+O WhatsApp da Marinella já está configurado no script.js: +55 14 99786-5238.
+3. Edite os produtos no array "products" no começo do script.js:
+   name, category, description, colors, sizes, price, tag e image.
+4. Coloque as fotos reais na pasta assets e informe o caminho em image.
+   Exemplo: image: "assets/conjunto-rosa.jpg"
+5. Substitua os produtos demonstrativos, preços e disponibilidade pelos dados reais.
+
+CATÁLOGO
+Para adicionar um produto, copie um objeto dentro da lista products, separe os objetos por vírgula e salve.
+Categorias usadas nos filtros: "Conjuntos", "Sutiãs" e "Calcinhas".
+
+WHATSAPP
+Os links estão configurados com mensagens automáticas por produto para o WhatsApp oficial informado.
+
+INSTAGRAM
+O link configurado é https://www.instagram.com/use.marinella/
+
+PUBLICAR NO GITHUB PAGES
+Envie index.html, styles.css, script.js e a pasta assets para a raiz do repositório.
+Depois, no GitHub, vá a Settings > Pages e configure a publicação a partir da branch principal (main), pasta /(root).
+Aguarde o GitHub Pages publicar o endereço do site.
+
+Este projeto é uma vitrine demonstrativa. Não inclui checkout, pagamentos, estoque ou painel administrativo.
